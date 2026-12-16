@@ -1,0 +1,19 @@
+{
+  "_ghi_chu": "Bang gia dung chung (khung chat: bang-gia.js; cong cu lo: cong-cu-lo/lo.py). USD / 1 trieu token. Nguon: platform.claude.com/docs/en/about-claude/pricing (mo 17/11/2026), skill claude-api (18/11/2026). Moi dong: mau (bieu thuc chinh quy khop ten model, xet tu tren xuong - opus-5-5 truoc opus-5), gia = [vao, ghi cache 5 phut, ghi cache 1 gio, doc cache, ra], cao = bac gia khi cau hoi > nguong_bac_cao token (Haiku 5.5). Lo (Message Batches) giam_lo x moi token.",
+  "nguong_bac_cao": 100000,
+  "tien_tim_web": 0.01,
+  "giam_lo": 0.5,
+  "model": [
+    { "mau": "fable-5-2|mythos-5-2", "gia": [8, 10, 16, 0.20, 40] },
+    { "mau": "opus-5-5", "gia": [4, 5, 8, 0.20, 20] },
+    { "mau": "sonnet-5-5", "gia": [2, 2.5, 4, 0.10, 10] },
+    { "mau": "haiku-5-5", "gia": [0.10, 0.125, 0.20, 0.01, 0.50], "cao": [0.50, 0.625, 1, 0.05, 2.50] },
+    { "mau": "fable-5-1|mythos-5-1", "gia": [10, 12.5, 20, 0.25, 50] },
+    { "mau": "fable-5|mythos-5", "gia": [10, 12.5, 20, 1, 50] },
+    { "mau": "opus-5|opus-4-[5-8]", "gia": [5, 6.25, 10, 0.50, 25] },
+    { "mau": "sonnet-5", "gia": [2, 2.5, 4, 0.20, 10] },
+    { "mau": "sonnet-4", "gia": [3, 3.75, 6, 0.30, 15] },
+    { "mau": "haiku-4-5", "gia": [1, 1.25, 2, 0.10, 5] },
+    { "mau": "opus-4", "gia": [15, 18.75, 30, 1.50, 75] }
+  ]
+}

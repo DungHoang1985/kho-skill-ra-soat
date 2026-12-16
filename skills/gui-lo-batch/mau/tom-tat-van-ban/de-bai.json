@@ -1,0 +1,9 @@
+{
+  "model": "claude-haiku-5-5",
+  "effort": "low",
+  "max_tokens": 2000,
+  "he_thong": "he-thong.md",
+  "luoc_do": "luoc-do.json",
+  "ra_du_kien": 400,
+  "cache": "1h"
+}

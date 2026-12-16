@@ -1,0 +1,12 @@
+{
+  "type": "object",
+  "properties": {
+    "tom_tat": { "type": "string" },
+    "viec_can_lam": { "type": "array", "items": { "type": "string" } },
+    "moc_thoi_gian": { "type": "array", "items": { "type": "string" } },
+    "muc_do": { "type": "string", "enum": ["gap", "thuong", "de_biet"] },
+    "ghi_chu": { "type": "string" }
+  },
+  "required": ["tom_tat", "viec_can_lam", "moc_thoi_gian", "muc_do", "ghi_chu"],
+  "additionalProperties": false
+}
